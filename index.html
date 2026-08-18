@@ -1300,6 +1300,12 @@
             gap:1.25rem;
             align-items:stretch;
         }
+        .foundation-combined { grid-column:1 / -1; }
+        .foundation-combined .feature-list {
+            display:grid;
+            grid-template-columns:repeat(2,minmax(0,1fr));
+            column-gap:1.5rem;
+        }
         .launch-bundle {
             border:2px solid var(--navy);
             border-radius:22px;
@@ -1548,6 +1554,7 @@
             .ram-module-grid,
             .launch-bundle-grid,
             .post-launch-grid { grid-template-columns:1fr; }
+            .foundation-combined .feature-list { grid-template-columns:1fr; }
             .ram-goals .strategy-card { min-height:130px; }
             .ram-about-card h4 { min-height:auto; }
             .launch-bundle-header { align-items:flex-start; }
@@ -1694,44 +1701,34 @@
         </div>
         <div class="ram-offer-layout">
             <div class="ram-module-grid">
-                <div class="module-card featured reveal">
-                    <div class="module-eyebrow">01 | Digital foundation</div>
-                    <div class="module-title">הקמת תשתית דיגיטלית לעמוד האינסטגרם</div>
-                    <p class="module-desc">בניית עמוד אחד שמאגד את שלושת עולמות המתחם תחת זהות ברורה, תוך שמירה על היכולת לשווק כל חלק בנפרד ובמקביל.</p>
-                    <div class="module-price"><span class="price-lockup"><bdi class="vat-note" dir="rtl">+ מע״מ</bdi><span class="current-price">₪6,500</span><span class="old-price">₪8,125</span></span></div>
+                <div class="module-card featured foundation-combined reveal">
+                    <div class="module-eyebrow">01 | Digital foundation &amp; initial production day</div>
+                    <div class="module-title">הקמת תשתית דיגיטלית ויום צילום מיתוגי ראשוני</div>
+                    <p class="module-desc">בניית עמוד אחד שמאגד את שלושת עולמות המתחם תחת זהות ברורה, לצד יצירת בנק תוכן ראשוני שממחיש את חוויית הלינה, האירוח והאירועים ומעניק לעמוד חומר איכותי להשקה.</p>
+                    <div class="module-price"><span class="price-lockup"><bdi class="vat-note" dir="rtl">+ מע״מ</bdi><span class="current-price">₪12,000</span><span class="old-price">₪15,000</span></span></div>
                     <ul class="feature-list">
                         <li><strong>פגישת אפיון</strong> - מטרות, קהלים ויעדים עסקיים</li>
                         <li><strong>ארכיטקטורת מסרים</strong> - זהות אחת ללינה, לאירועים ולחללים</li>
-                        <li><strong>שפה חזותית וקריאייטיב</strong> - נראות מותאמת לאופי המקום</li>
+                        <li><strong>שפה חזותית וקריאייטיב</strong> - נראות מותאמת לאופי המקום, בהתבסס על נכסי המיתוג הקיימים</li>
                         <li><strong>הגדרת קהלי יעד</strong> - כלות, מארחי אירועים, קבוצות ועסקים</li>
                         <li><strong>ניסוח Bio שיווקי</strong> - מסר ברור והנעה לפעולה</li>
                         <li><strong>הקמת העמוד מאפס</strong> - תשתית טכנית ועיצובית מלאה</li>
                         <li><strong>עוגני תוכן וטונציה</strong> - בסיס לתקשורת עקבית</li>
                         <li><strong>גריד, Highlights ו-10 פוסטים ראשונים</strong> - כתיבה ועיצוב</li>
-                    </ul>
-                    <div class="module-note">תשלום חד-פעמי. המודול אינו כולל צילום בפועל או תקציב פרסום ממומן.</div>
-                </div>
-
-                <div class="module-card reveal">
-                    <div class="module-eyebrow">02 | Initial production day</div>
-                    <div class="module-title">יום צילום מיתוגי ראשוני למתחם</div>
-                    <p class="module-desc">יצירת בנק תוכן ראשוני שממחיש את חוויית הלינה, האירוח והאירועים ומעניק לעמוד חומר איכותי להשקה.</p>
-                    <div class="module-price"><span class="price-lockup"><bdi class="vat-note" dir="rtl">+ מע״מ</bdi><span class="current-price">₪3,000</span><span class="old-price">₪3,750</span></span></div>
-                    <ul class="feature-list">
                         <li><strong>הכנה ושוט-ליסט</strong> - תכנון יום הצילום לפי שלושת חלקי המתחם</li>
                         <li><strong>צילום חדרי הלינה והבריכה</strong> - אווירה, פרטים וחוויית אירוח</li>
                         <li><strong>צילום שטח החוץ</strong> - המחשת האפשרויות לאירועים ורסטיליים</li>
                         <li><strong>צילום שני החללים הסגורים</strong> - לקבוצות קטנות וגדולות</li>
-                        <li><strong>הפקת כלה לדוגמה</strong> - המחשת חוויית ההתארגנות והפנטזיה</li>
+                        <li><strong>הפקת כלה לדוגמה</strong> - המחשת חוויית ההתארגנות</li>
                         <li><strong>50 תמונות ערוכות</strong> - סטילס מקצועי לשימוש דיגיטלי</li>
                         <li><strong>4 סרטוני Reels ערוכים</strong> - בפורמט מותאם לרשתות</li>
                         <li><strong>מאגר קטעי וידאו</strong> - לשימוש שוטף בתוכן עתידי</li>
                     </ul>
-                    <div class="module-note">המחיר אינו כולל איפור, שיער, סטיילינג, דוגמנית או ספקים חיצוניים; אלה יתומחרו בנפרד בהתאם לקונספט.</div>
+                    <div class="module-note">המחיר אינו כולל איפור, שיער, סטיילינג, דוגמנית, ספקים חיצוניים, ציוד או ארט הנדרשים לצילומים; אלה יתומחרו בנפרד בהתאם לקונספט.</div>
                 </div>
 
                 <div class="module-card reveal">
-                    <div class="module-eyebrow">03 | Monthly management</div>
+                    <div class="module-eyebrow">02 | Monthly management</div>
                     <div class="module-title">ניהול שוטף ושיווק ממומן</div>
                     <p class="module-desc">אסטרטגיה, קריאייטיב וניהול חודשי שמייצרים נוכחות עקבית ומקדמים במקביל את הלינה, האירועים והחללים.</p>
                     <div class="retainer-pricing">
@@ -1760,7 +1757,7 @@
                 </div>
 
                 <div class="module-card ram-commission reveal">
-                    <div class="module-eyebrow">04 | Client content service</div>
+                    <div class="module-eyebrow">03 | Client content service</div>
                     <div class="module-title">שירות צילום תוכן ללקוחות המתחם</div>
                     <p class="module-desc">שירות משלים שניתן להציע לכלות ביום ההתארגנות, לחוגגי אירועים פרטיים וללקוחות עסקיים שמקיימים אירוע במקום.</p>
                     <div class="commission-rate">
@@ -1780,7 +1777,7 @@
             </div>
         </div>
         <p style="margin-top:1.2rem; font-size:.78rem; color:var(--text-light); text-align:center;">* כל המחירים המוצגים הם לאחר 20% הנחה.</p>
-        <p style="margin-top:.4rem; font-size:.78rem; color:var(--text-light); text-align:center;">* ניתן לבחור כל מודול בנפרד. לצורך השקה מלאה מומלץ לשלב בין הקמת התשתית, יום הצילום הראשוני והניהול השוטף.</p>
+        <p style="margin-top:.4rem; font-size:.78rem; color:var(--text-light); text-align:center;">* ניתן לבחור כל מודול בנפרד. לצורך השקה מלאה מומלץ להתחיל במודול ההקמה ויום הצילום הראשוני ולהמשיך לניהול שוטף.</p>
     </div>
 </section>
 </div>
